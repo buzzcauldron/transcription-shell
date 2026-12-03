@@ -1,0 +1,44 @@
+book	page	stem	gold_label	gold_notes	doclay_table_frac	doclay_figure_frac	grid_is_table	grid_score	n_hlines	n_vlines
+cccc_422	041	fr610kh2998_252F422_041_TC_46_default	easter_grid	arched lunar/paschal columns (kl febr / non apr)	0.0	0.612	True	1.0	28	4
+cccc_422	042	fr610kh2998_252F422_042_TC_46_default	easter_grid	ruled lunar-letter grid, 19-row cycle	0.0	1.0	True	1.0	27	19
+cccc_422	043	fr610kh2998_252F422_043_TC_46_default	easter_grid	ruled lunar-letter grid, page 43	0.0	0.701	True	1.0	18	22
+cccc_422	044	fr610kh2998_252F422_044_TC_46_default	easter_grid	paschal years; Nulle; k.apr / k.mai dates	0.0	0.816	True	1.0	25	9
+cccc_422	045	fr610kh2998_252F422_045_TC_46_default	easter_grid	partial paschal table at head, rest blank	0.0	1.0	False	0.113	9	2
+cccc_422	030	fr610kh2998_252F422_030_TC_46_default	kalendar	saints calendar (Feb); not computus	0.0	0.792	True	1.0	16	8
+cccc_422	032	fr610kh2998_252F422_032_TC_46_default	kalendar	saints calendar (Apr/May)	0.0	0.777	True	0.6	6	4
+cccc_422	035	fr610kh2998_252F422_035_TC_46_default	kalendar	saints calendar (July)	0.0	0.83	True	1.0	10	12
+cccc_422	038	fr610kh2998_252F422_038_TC_46_default	kalendar	saints calendar (Oct)	0.0	0.797	True	1.0	20	9
+cccc_422	039	fr610kh2998_252F422_039_TC_46_default	kalendar	saints calendar (Nov)	0.0	0.848	True	1.0	9	5
+cccc_422	040	fr610kh2998_252F422_040_TC_46_default	kalendar	saints calendar (Dec)	0.0	0.796	True	1.0	15	4
+cccc_422	010	fr610kh2998_252F422_010_TC_46_default	prose	OE religious prose	0.0	0.0	False	0.088	26	1
+cccc_422	015	fr610kh2998_252F422_015_TC_46_default	prose	OE prose; Saturnus / Salomon	0.0	0.808	True	1.0	14	8
+cccc_422	046	fr610kh2998_252F422_046_TC_46_default	prose	OE computus notes (not a grid)	0.0	0.778	True	1.0	48	38
+cccc_422	047	fr610kh2998_252F422_047_TC_46_default	prose	OE notes; mentions epact / concurrentes	0.0	0.82	True	1.0	37	19
+cccc_422	100	fr610kh2998_252F422_100_TC_46_default	prose	Latin missal/gospel prose	0.0	1.0	False	0.25	5	19
+pal_lat_495	279v	Pal.lat.495.f.279v_default	easter_grid	Dionysian circulus 22; AN/ind/epact/conc	0.0	0.366	True	0.75	6	5
+pal_lat_495	280r	Pal.lat.495.f.280r_default	easter_grid	circulus 23; header epact conc; Nulle	0.0	0.0	False	0.15	12	2
+pal_lat_495	280v	Pal.lat.495.f.280v_default	easter_grid	circulus 24	0.0	0.362	False	0.025	4	1
+pal_lat_495	281r	Pal.lat.495.f.281r_default	easter_grid	circulus 25; last cycle	0.0	0.0	False	0.075	6	2
+pal_lat_495	279r	Pal.lat.495.f.279r_default	prose	liturgy; Vigilia Pentecostes / paschale	0.0	0.346	False	0.175	33	2
+pal_lat_495	281v	Pal.lat.495.f.281v_default	prose	Oratio sacerdotis ante celebrationem misse	0.0	0.0	True	1.0	25	5
+pal_lat_495	010r	Pal.lat.495.f.010r_default	prose	liturgical orations	0.0	0.0	False	0.088	22	1
+pal_lat_495	277v	Pal.lat.495.f.277v_default	prose	Missa pro omni gradu ecclesie	0.0	0.337	False	0.088	21	1
+pal_lat_495	278v	Pal.lat.495.f.278v_default	prose	Missa tempore mortali	0.0	0.0	False	0.15	12	2
+csg_0349	001	csg-0349_001_default	blank	empty flyleaf	0.0	0.682	False	0.013	2	1
+csg_0349	005	csg-0349_005_default	prose	collects; Ad s. Andream	0.0	0.652	True	1.0	28	7
+csg_0349	009	csg-0349_009_default	prose	collects; Ad fontes	0.0	0.638	True	1.0	27	13
+csg_0349	020	csg-0349_020_default	prose	collectarium prose	0.0	0.634	True	1.0	23	9
+csg_0349	040	csg-0349_040_default	prose	collectarium prose	0.0	0.0	True	1.0	28	10
+csg_0349	060	csg-0349_060_default	prose	collectarium; In vigilia	0.0	0.522	True	1.0	28	9
+csg_0349	080	csg-0349_080_default	prose	pontifical/collects	0.0	0.652	True	1.0	28	11
+csg_0349	100	csg-0349_100_default	prose	collectarium prose	0.0	0.579	True	1.0	29	16
+blb_aug_perg_229	16935	16935_default	prose	Incipit De officiis; not a table	0.0	0.669	True	1.0	19	6
+blb_aug_perg_229	16936	16936_default	prose	prose + Kodak color chart (DocLay FP dt=0.22)	0.22	0.465	False	0.25	27	3
+blb_aug_perg_229	16956	16956_default	other	damaged board / Reichenau sticker (DocLay FP dt=0.21)	0.214	0.598	True	1.0	12	5
+blb_aug_perg_229	16998	16998_default	prose	computus-adjacent prose (circulus / decennovenalis talk)	0.0	0.702	True	1.0	20	5
+blb_aug_perg_229	17000	17000_default	prose	computus prose with a few red kalend numbers	0.0	0.685	True	1.0	17	7
+blb_aug_perg_229	17005	17005_default	prose	De pane / theological prose	0.0	0.745	True	1.0	24	4
+blb_aug_perg_229	17050	17050_default	prose	ecclesiological prose	0.0	0.624	True	1.0	31	26
+blb_aug_perg_229	17100	17100_default	prose	theological prose	0.0	0.65	True	1.0	32	12
+blb_aug_perg_229	17150	17150_default	prose	vita; Finitur hac vita	0.0	0.645	True	1.0	21	12
+blb_aug_perg_229	17200	17200_default	prose	theological prose	0.0	0.677	True	1.0	28	7

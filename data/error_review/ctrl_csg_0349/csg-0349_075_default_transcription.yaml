@@ -1,0 +1,51 @@
+transcriptionOutput:
+  metadata:
+    modelId: kraken-htr
+    notes: 'htr_only: on-machine Kraken; not protocol-compliant (no LLM correct)'
+  segments:
+  - text: segr&e & conpl&cc onctione pona
+    position: main
+  - text: 'eccs suꝑ celtecre: Tum uero cercidi'
+    position: main
+  - text: ec conus cespiciens ccclicem. ce subdi
+    position: main
+  - text: ce cono &ponit ipsum iux oblactionis.
+    position: main
+  - text: ponlificis ceddex tene pcer ten Tunc
+    position: main
+  - text: ponlif&x inclinceto uulto inler ric dic̃ o
+    position: main
+  - text: rictionem suꝑ oblectionis. Itec utnullur
+    position: main
+  - text: 'preter dm̃ &ipsum ceudicet nisi teenlũ:'
+    position: main
+  - text: Per omnice seculec seculorum. &utclixe
+    position: main
+  - text: rini. om. amex. Ipse stectim dicit dñs uo
+    position: main
+  - text: 'bis cum rer pondenlib: omnibus cemen'
+    position: main
+  - text: '& cũ spu tuo dic̃ sur sũ cordec respon'
+    position: main
+  - text: 'denlib: omnibus cebemus ceddño. Ipse'
+    position: main
+  - text: dicit gric ticcs cegcemus dno dõ &om
+    position: main
+  - text: res pon denaibus dignũ &iustum. In de
+    position: main
+  - text: ponli fex &eucenr uocem & cliẽ
+    position: main
+  - text: psce p̃fectionem Itcc utceb  om
+    position: main
+  - text: nibus. ccudicctur. Deinde cuuene
+    position: main
+  - text: rit. cedorret domincctiones. om̃ epi pi
+    position: main
+  - text: biten & dice com in clinccn uultum in
+    position: main
+  - text: 'terne: Cu ceũ ꝑuenent ut diceot: supli'
+    position: main
+  - text: e confessione dicenies. Inclinceno
+    position: main
+  - text: iterum sub dice comi ꝓdecmunlibus
+    position: main

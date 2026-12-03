@@ -1,0 +1,55 @@
+transcriptionOutput:
+  metadata:
+    modelId: kraken-htr
+    notes: 'htr_only: on-machine Kraken; not protocol-compliant (no LLM correct)'
+  segments:
+  - text: isti. Dic nobis. & uelle
+    position: main
+  - text: pos sequs precepis.
+    position: main
+  - text: ⁊ popeilo del cceter
+    position: main
+  - text: nitie tem UO CCTOU
+    position: main
+  - text: miesit fides cor diuim
+    position: main
+  - text: pieties ac tlore
+    position: main
+  - text: s qui crederes me
+    position: main
+  - text: Dme bieptis mectis in
+    position: main
+  - text: no ucesti ane sere
+    position: main
+  - text: TIs in xpo con cedle
+    position: main
+  - text: o dicc urt nullo en
+    position: main
+  - text: ORIS IMCUrsU
+    position: main
+  - text: i
+    position: main
+  - text: XCCTI
+    position: main
+  - text: mtue benedictio
+    position: main
+  - text: a
+    position: main
+  - text: Dn
+    position: main
+  - text: amit Tecri
+    position: main
+  - text: p
+    position: main
+  - text: Cran
+    position: main
+  - text: qunpro siclarte muir
+    position: main
+  - text: CCCMFICiU peescha
+    position: main
+  - text: fecisti propicias
+    position: main
+  - text: ip
+    position: main
+  - text: GCCTIOnib nis
+    position: main

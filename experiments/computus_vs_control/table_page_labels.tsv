@@ -1,0 +1,44 @@
+book	page	stem	gold_label	gold_notes	doclay_table_frac	grid_score
+cccc_422	041	fr610kh2998_252F422_041_TC_46_default	easter_grid	arched lunar/paschal columns (kl febr / non apr)
+cccc_422	042	fr610kh2998_252F422_042_TC_46_default	easter_grid	ruled lunar-letter grid, 19-row cycle
+cccc_422	043	fr610kh2998_252F422_043_TC_46_default	easter_grid	ruled lunar-letter grid, page 43
+cccc_422	044	fr610kh2998_252F422_044_TC_46_default	easter_grid	paschal years; Nulle; k.apr / k.mai dates
+cccc_422	045	fr610kh2998_252F422_045_TC_46_default	easter_grid	partial paschal table at head, rest blank
+cccc_422	030	fr610kh2998_252F422_030_TC_46_default	kalendar	saints calendar (Feb); not computus
+cccc_422	032	fr610kh2998_252F422_032_TC_46_default	kalendar	saints calendar (Apr/May)
+cccc_422	035	fr610kh2998_252F422_035_TC_46_default	kalendar	saints calendar (July)
+cccc_422	038	fr610kh2998_252F422_038_TC_46_default	kalendar	saints calendar (Oct)
+cccc_422	039	fr610kh2998_252F422_039_TC_46_default	kalendar	saints calendar (Nov)
+cccc_422	040	fr610kh2998_252F422_040_TC_46_default	kalendar	saints calendar (Dec)
+cccc_422	010	fr610kh2998_252F422_010_TC_46_default	prose	OE religious prose
+cccc_422	015	fr610kh2998_252F422_015_TC_46_default	prose	OE prose; Saturnus / Salomon
+cccc_422	046	fr610kh2998_252F422_046_TC_46_default	prose	OE computus notes (not a grid)
+cccc_422	047	fr610kh2998_252F422_047_TC_46_default	prose	OE notes; mentions epact / concurrentes
+cccc_422	100	fr610kh2998_252F422_100_TC_46_default	prose	Latin missal/gospel prose
+pal_lat_495	279v	Pal.lat.495.f.279v_default	easter_grid	Dionysian circulus 22; AN/ind/epact/conc
+pal_lat_495	280r	Pal.lat.495.f.280r_default	easter_grid	circulus 23; header epact conc; Nulle
+pal_lat_495	280v	Pal.lat.495.f.280v_default	easter_grid	circulus 24
+pal_lat_495	281r	Pal.lat.495.f.281r_default	easter_grid	circulus 25; last cycle
+pal_lat_495	279r	Pal.lat.495.f.279r_default	prose	liturgy; Vigilia Pentecostes / paschale
+pal_lat_495	281v	Pal.lat.495.f.281v_default	prose	Oratio sacerdotis ante celebrationem misse
+pal_lat_495	010r	Pal.lat.495.f.010r_default	prose	liturgical orations
+pal_lat_495	277v	Pal.lat.495.f.277v_default	prose	Missa pro omni gradu ecclesie
+pal_lat_495	278v	Pal.lat.495.f.278v_default	prose	Missa tempore mortali
+csg_0349	001	csg-0349_001_default	blank	empty flyleaf
+csg_0349	005	csg-0349_005_default	prose	collects; Ad s. Andream
+csg_0349	009	csg-0349_009_default	prose	collects; Ad fontes
+csg_0349	020	csg-0349_020_default	prose	collectarium prose
+csg_0349	040	csg-0349_040_default	prose	collectarium prose
+csg_0349	060	csg-0349_060_default	prose	collectarium; In vigilia
+csg_0349	080	csg-0349_080_default	prose	pontifical/collects
+csg_0349	100	csg-0349_100_default	prose	collectarium prose
+blb_aug_perg_229	16935	16935_default	prose	Incipit De officiis; not a table
+blb_aug_perg_229	16936	16936_default	prose	prose + Kodak color chart (DocLay FP dt=0.22)
+blb_aug_perg_229	16956	16956_default	other	damaged board / Reichenau sticker (DocLay FP dt=0.21)
+blb_aug_perg_229	16998	16998_default	prose	computus-adjacent prose (circulus / decennovenalis talk)
+blb_aug_perg_229	17000	17000_default	prose	computus prose with a few red kalend numbers
+blb_aug_perg_229	17005	17005_default	prose	De pane / theological prose
+blb_aug_perg_229	17050	17050_default	prose	ecclesiological prose
+blb_aug_perg_229	17100	17100_default	prose	theological prose
+blb_aug_perg_229	17150	17150_default	prose	vita; Finitur hac vita
+blb_aug_perg_229	17200	17200_default	prose	theological prose
